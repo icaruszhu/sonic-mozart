@@ -1,3 +1,5 @@
+![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19511288.svg)
+
 ## Sonic Mozart
 ![Mozart portrait](./img/Wolfgang-amadeus-mozart.png "Mozart portrait")
 
