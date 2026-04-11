@@ -1,8 +1,11 @@
 # -*- mode: sonic-pi -*-
 # Mozart K545, First Movement
 # CZ: This version has added section markers (e.g. expostion, development, recaputlation etc.)
-# code by Chen Zhu, Chris Hill & Rosie-May Kennedy  6 July 2024
-# #TODO: add & check full-bar trills to bb25, bb25, bt70,bb70
+# Code manually by Chen Zhu, Chris Hill & Rosie-May Kennedy  6 July 2024
+
+#Chen W. Zhu, Chris Hill, Rosie-May Kennedy (University of Birmingham), “Sonic Mozart: Coding Mozart’s Piano Sonata No. 16 in C Major (K545) in Sonic Pi with a Programmatic Approach” (Summer 2024) at https://github.com/icaruszhu/sonic-mozart
+
+# #TODO | cz's note: find a better way of coding full-bar trills in bars 25 & 70
 
 #-----note duration ------------------
 w = 4.0 # whole note; semibreve
