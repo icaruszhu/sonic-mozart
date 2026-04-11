@@ -11,7 +11,8 @@ Mozart composed Piano Sonata No. 16 in C major (K. 545) in 1788. The Sonata cont
 
 We manually coded the first movement of this work using Sonic Pi in the summer of 2024. It took us a few weeks to get this done. In order to keep the code neat, we have used `lambda` functions with variables indicating bar numbers, which, in our view, are a bit more human readable. More explanatory text about the coding practice and our reflection can be found here:
 
-- Chen W. Zhu, Christopher Hill and Rosie-May Kennedy, ‘Investigating Sonic Pi as Music Encoding’ (17 July 2024) at https://cwzhu.gitlab.io/pages/CRI-Sonic-Pi-2024.html
+- Chen W. Zhu, Christopher Hill and Rosie-May Kennedy, ‘Investigating Sonic Pi as Music Encoding’ (17 July 2024) at <https://doi.org/10.5281/zenodo.19511288>
+  - GitHub repo: https://cwzhu.gitlab.io/pages/CRI-Sonic-Pi-2024.html
 
 We've tried our best to have the coded these many notes in the most sensible way, but there might still be errors. It is worth noting there can be multiple ways of encoding a music work like this, and we have only provided one version among many possibilities. Pull requests are welcome if you spot any mistakes. 
 
